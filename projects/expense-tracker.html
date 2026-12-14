@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Tracker | Joslene Rose Pagaduan</title>
+
+    <meta name="description"
+        content="Expense Tracker project case study covering full-stack development, financial analytics, database design, application security, and automated testing.">
+
+    <meta name="author" content="Joslene Rose Pagaduan">
+    <meta name="theme-color" content="#0b0f19">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar navbar-expand-lg fixed-top portfolio-navbar"
+        data-bs-theme="dark"
+        aria-label="Main navigation">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="../index.html">
+                Joslene<span class="text-accent">.</span>
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#about">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                            href="../index.html#projects">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#contact">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <!-- Project Introduction -->
+
+        <section class="case-study-hero">
+
+            <div class="container">
+
+                <a href="../index.html#projects" class="back-link">
+
+                    <i class="fa-solid fa-arrow-left"
+                        aria-hidden="true"></i>
+
+                    Back to Projects
+
+                </a>
+
+                <div>
+
+                    <span class="section-label">
+                        Full-Stack Web Application
+                    </span>
+
+                    <h1 class="case-study-title">
+                        Expense <span class="text-accent">Tracker</span>
+                    </h1>
+
+                    <p class="case-study-description">
+                        A personal finance management application designed
+                        to simplify income and expense tracking, monthly
+                        budgeting, savings goal management, and financial
+                        analysis through a centralized dashboard.
+                    </p>
+
+                    <div class="tech-stack mb-4">
+
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">Supabase</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Recharts</span>
+                        <span class="tech-tag">Vitest</span>
+                        <span class="tech-tag">Vercel</span>
+
+                    </div>
+
+                    <a
+                        href="https://expense-tracker-puce-nu-26.vercel.app"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-primary-custom">
+
+                        Launch Application
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"
+                            aria-hidden="true"></i>
+
+                    </a>
+
+                    <p class="small mt-3">
+                        The live application requires user authentication.
+                    </p>
+
+                </div>
+
+                <div class="case-study-banner">
+
+                    <img
+                        src="../assets/images/projects/expense-tracker_dashboard.png"
+                        alt="Expense Tracker dashboard displaying financial summaries and spending analytics"
+                        fetchpriority="high">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Statistics -->
+
+        <section class="case-study-section section-alt">
+
+            <div class="container">
+
+                <div class="row g-4">
+
+                    <div class="col-6 col-lg-3">
+
+                        <div class="stat-card">
+
+                            <span class="stat-value">6</span>
+
+                            <span class="stat-label">
+                                Financial Modules
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+
+                        <div class="stat-card">
+
+                            <span class="stat-value">7</span>
+
+                            <span class="stat-label">
+                                Database Tables
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+
+                        <div class="stat-card">
+
+                            <span class="stat-value">177</span>
+
+                            <span class="stat-label">
+                                Passing Unit Tests at Last Verification
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+
+                        <div class="stat-card">
+
+                            <span class="stat-value">10</span>
+
+                            <span class="stat-label">
+                                Automated Test Files
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Overview -->
+
+        <section class="case-study-section">
+
+            <div class="container">
+
+                <span class="section-label">Background</span>
+
+                <h2>Project Overview</h2>
+
+                <p>
+                    Managing personal finances across different accounts,
+                    spending categories, budgets, and savings goals can
+                    become difficult without a centralized system.
+                    Expense Tracker was developed to provide an organized
+                    and accessible approach to personal financial management.
+                </p>
+
+                <p>
+                    The project combines modern web development,
+                    relational database design, authentication,
+                    financial calculations, interactive data visualization,
+                    and automated testing within a single application.
+                </p>
+
+                <p>
+                    It also serves as a hands-on learning project for
+                    applying software engineering principles throughout
+                    the development lifecycle, from initial requirements
+                    and implementation to testing and deployment.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Objectives -->
+
+        <section class="case-study-section section-alt">
+
+            <div class="container">
+
+                <span class="section-label">Objectives</span>
+
+                <h2>Project Goals</h2>
+
+                <ul class="detail-list">
+
+                    <li>
+                        Provide a centralized platform for managing
+                        personal income and expenses.
+                    </li>
+
+                    <li>
+                        Present meaningful financial information through
+                        dashboards, charts, and spending summaries.
+                    </li>
+
+                    <li>
+                        Support monthly budgeting and savings goal tracking.
+                    </li>
+
+                    <li>
+                        Maintain data integrity through validation,
+                        relational constraints, and access controls.
+                    </li>
+
+                    <li>
+                        Build a maintainable application using a modular
+                        architecture and reusable components.
+                    </li>
+
+                    <li>
+                        Apply automated testing and production deployment
+                        practices.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- Core Features -->
+
+        <section class="case-study-section">
+
+            <div class="container">
+
+                <span class="section-label">Functionality</span>
+
+                <h2>Core Features</h2>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-chart-pie"
+                                aria-hidden="true"></i>
+
+                            <h3>Financial Dashboard</h3>
+
+                            <p>
+                                Displays income, expenses, net cash flow,
+                                savings rate, and spending trends through
+                                interactive financial visualizations.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-money-bill-transfer"
+                                aria-hidden="true"></i>
+
+                            <h3>Transaction Management</h3>
+
+                            <p>
+                                Supports creating, viewing, updating, and
+                                deleting financial transactions with
+                                category, account, and date filters.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-wallet"
+                                aria-hidden="true"></i>
+
+                            <h3>Budget Management</h3>
+
+                            <p>
+                                Enables monthly category-based budgeting,
+                                spending progress monitoring, and
+                                budget utilization indicators.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-bullseye"
+                                aria-hidden="true"></i>
+
+                            <h3>Savings Goals</h3>
+
+                            <p>
+                                Tracks financial targets, individual
+                                contributions, completion progress,
+                                and target dates.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-chart-line"
+                                aria-hidden="true"></i>
+
+                            <h3>Financial Analytics</h3>
+
+                            <p>
+                                Provides spending breakdowns, historical
+                                trends, financial comparisons, rule-based
+                                insights, and CSV reporting.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-building-columns"
+                                aria-hidden="true"></i>
+
+                            <h3>Account Management</h3>
+
+                            <p>
+                                Organizes cash, bank accounts, e-wallets,
+                                and credit cards with calculated balances
+                                and account archiving functionality.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Technology Stack -->
+
+        <section class="case-study-section section-alt">
+
+            <div class="container">
+
+                <span class="section-label">Technologies</span>
+
+                <h2>Technology Stack</h2>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-laptop-code"
+                                aria-hidden="true"></i>
+
+                            <h3>Frontend</h3>
+
+                            <div class="tech-stack mb-3">
+
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Tailwind CSS</span>
+                                <span class="tech-tag">shadcn/ui</span>
+                                <span class="tech-tag">Recharts</span>
+
+                            </div>
+
+                            <p>
+                                Responsive interfaces, reusable components,
+                                interactive charts, and type-safe
+                                application development.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-server"
+                                aria-hidden="true"></i>
+
+                            <h3>Backend and Database</h3>
+
+                            <div class="tech-stack mb-3">
+
+                                <span class="tech-tag">Next.js Server Actions</span>
+                                <span class="tech-tag">Supabase</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">SQL</span>
+
+                            </div>
+
+                            <p>
+                                Server-side business logic, relational
+                                data management, authentication,
+                                and database access policies.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-shield-halved"
+                                aria-hidden="true"></i>
+
+                            <h3>Validation and Testing</h3>
+
+                            <div class="tech-stack mb-3">
+
+                                <span class="tech-tag">Zod</span>
+                                <span class="tech-tag">React Hook Form</span>
+                                <span class="tech-tag">Vitest</span>
+                                <span class="tech-tag">ESLint</span>
+
+                            </div>
+
+                            <p>
+                                Structured input validation, form
+                                management, automated unit testing,
+                                and static code quality checks.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-cloud"
+                                aria-hidden="true"></i>
+
+                            <h3>Deployment and Version Control</h3>
+
+                            <div class="tech-stack mb-3">
+
+                                <span class="tech-tag">Git</span>
+                                <span class="tech-tag">GitHub</span>
+                                <span class="tech-tag">Vercel</span>
+
+                            </div>
+
+                            <p>
+                                Version-controlled development,
+                                environment configuration, production
+                                builds, and cloud deployment.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- System Architecture -->
+
+        <section class="case-study-section">
+
+            <div class="container">
+
+                <span class="section-label">Engineering</span>
+
+                <h2>System Architecture</h2>
+
+                <p>
+                    The application follows a modular full-stack
+                    architecture that separates presentation,
+                    business logic, validation, and database operations.
+                </p>
+
+                <div class="architecture-block mb-4">
+
+                    <pre>User / Web Browser
+        |
+        v
+Next.js Application
+        |
+        +-- React Components
+        +-- Server Components
+        +-- Form Validation
+        +-- Financial Visualizations
+        |
+        v
+Server Actions and Data Access
+        |
+        +-- Authentication Checks
+        +-- Business Logic
+        +-- Input Validation
+        |
+        v
+Supabase
+        |
+        +-- Authentication
+        +-- Row Level Security
+        +-- PostgreSQL Database</pre>
+
+                </div>
+
+                <p>
+                    The frontend provides the user interface, while
+                    server-side operations handle authenticated data
+                    access, validation, and financial business logic.
+                    PostgreSQL stores relational financial records,
+                    with Supabase providing authentication and
+                    database access controls.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Database Design -->
+
+        <section class="case-study-section section-alt">
+
+            <div class="container">
+
+                <span class="section-label">Data Management</span>
+
+                <h2>Database Design</h2>
+
+                <p>
+                    The relational database consists of seven primary
+                    tables that support financial records, user
+                    preferences, and application functionality.
+                </p>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <h3>Profiles</h3>
+
+                            <p>
+                                Stores user profile information,
+                                currency, and timezone preferences.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <h3>Accounts</h3>
+
+                            <p>
+                                Stores financial account information,
+                                initial balances, and account status.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <h3>Categories</h3>
+
+                            <p>
+                                Organizes income and expense
+                                classifications.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <h3>Transactions</h3>
+
+                            <p>
+                                Records financial activities associated
+                                with accounts and categories.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <h3>Budgets</h3>
+
+                            <p>
+                                Stores monthly spending limits for
+                                individual expense categories.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <h3>Savings Goals</h3>
+
+                            <p>
+                                Maintains financial targets, target
+                                dates, and goal status.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="feature-card">
+
+                            <h3>Goal Contributions</h3>
+
+                            <p>
+                                Records individual contributions
+                                associated with savings goals.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <p class="mt-4">
+                    Primary keys, foreign keys, composite relationships,
+                    check constraints, and indexes support data
+                    consistency and efficient query operations.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Security -->
+
+        <section class="case-study-section">
+
+            <div class="container">
+
+                <span class="section-label">Application Reliability</span>
+
+                <h2>Security and Data Integrity</h2>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-lock"
+                                aria-hidden="true"></i>
+
+                            <h3>Authentication</h3>
+
+                            <p>
+                                User registration, login, session
+                                management, and protected application
+                                routes through Supabase Authentication.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-user-shield"
+                                aria-hidden="true"></i>
+
+                            <h3>Row Level Security</h3>
+
+                            <p>
+                                Database access policies restrict
+                                financial records according to
+                                authenticated user ownership.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-circle-check"
+                                aria-hidden="true"></i>
+
+                            <h3>Input Validation</h3>
+
+                            <p>
+                                Schema-based validation checks
+                                financial amounts, identifiers,
+                                dates, and other application inputs.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <i class="fa-solid fa-file-csv"
+                                aria-hidden="true"></i>
+
+                            <h3>CSV Export Protection</h3>
+
+                            <p>
+                                Exported text fields are escaped
+                                and sanitized to reduce spreadsheet
+                                formula injection risks.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Application Gallery -->
+
+        <section class="case-study-section section-alt">
+
+            <div class="container">
+
+                <span class="section-label">Application Interface</span>
+
+                <h2>Project Gallery</h2>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+
+                        <article class="screenshot-card">
+
+                            <img
+                                src="../assets/images/projects/expense-tracker_dashboard.png"
+                                alt="Financial dashboard overview"
+                                loading="lazy">
+
+                            <div class="screenshot-caption">
+
+                                <h3>Dashboard</h3>
+
+                                <p>
+                                    Financial summaries, cash flow,
+                                    and spending visualizations.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="screenshot-card">
+
+                            <img
+                                src="../assets/images/projects/expense-tracker_transactions.png"
+                                alt="Transaction management interface"
+                                loading="lazy">
+
+                            <div class="screenshot-caption">
+
+                                <h3>Transactions</h3>
+
+                                <p>
+                                    Income and expense records with
+                                    search and filtering capabilities.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="screenshot-card">
+
+                            <img
+                                src="../assets/images/projects/expense-tracker_budgets.png"
+                                alt="Monthly budget management interface"
+                                loading="lazy">
+
+                            <div class="screenshot-caption">
+
+                                <h3>Budgets</h3>
+
+                                <p>
+                                    Monthly spending limits and
+                                    budget utilization tracking.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="screenshot-card">
+
+                            <img
+                                src="../assets/images/projects/expense-tracker_goals.png"
+                                alt="Savings goal management interface"
+                                loading="lazy">
+
+                            <div class="screenshot-caption">
+
+                                <h3>Savings Goals</h3>
+
+                                <p>
+                                    Financial targets, contributions,
+                                    and completion progress.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="screenshot-card">
+
+                            <img
+                                src="../assets/images/projects/expense-tracker_analytics.png"
+                                alt="Financial analytics and reporting interface"
+                                loading="lazy">
+
+                            <div class="screenshot-caption">
+
+                                <h3>Analytics</h3>
+
+                                <p>
+                                    Financial trends, category
+                                    breakdowns, and reporting.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="screenshot-card">
+
+                            <img
+                                src="../assets/images/projects/expense-tracker_accounts.png"
+                                alt="Financial account management interface"
+                                loading="lazy">
+
+                            <div class="screenshot-caption">
+
+                                <h3>Accounts</h3>
+
+                                <p>
+                                    Financial account organization
+                                    and calculated balances.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="screenshot-card">
+
+                            <img
+                                src="../assets/images/projects/expense-tracker_login.png"
+                                alt="Expense Tracker authentication interface"
+                                loading="lazy">
+
+                            <div class="screenshot-caption">
+
+                                <h3>Authentication</h3>
+
+                                <p>
+                                    User login and access to
+                                    protected financial information.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Testing -->
+
+        <section class="case-study-section">
+
+            <div class="container">
+
+                <span class="section-label">Quality Assurance</span>
+
+                <h2>Testing and Verification</h2>
+
+                <p>
+                    Automated unit tests were developed to verify
+                    financial calculations, validation rules,
+                    reporting utilities, and application business logic.
+                </p>
+
+                <div class="row g-4 mb-4">
+
+                    <div class="col-md-4">
+
+                        <div class="stat-card">
+
+                            <span class="stat-value">177</span>
+
+                            <span class="stat-label">
+                                Passing Unit Tests
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <div class="stat-card">
+
+                            <span class="stat-value">10</span>
+
+                            <span class="stat-label">
+                                Test Files
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <div class="stat-card">
+
+                            <span class="stat-value">0</span>
+
+                            <span class="stat-label">
+                                Failed Unit Tests
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <ul class="detail-list">
+
+                    <li>Financial calculation and aggregation tests.</li>
+
+                    <li>Transaction and account validation tests.</li>
+
+                    <li>Budget utilization and status calculations.</li>
+
+                    <li>Savings goal progress calculations.</li>
+
+                    <li>Analytics date range and reporting logic.</li>
+
+                    <li>CSV formatting and formula injection protection.</li>
+
+                    <li>TypeScript type checking and ESLint checks.</li>
+
+                    <li>Production build verification.</li>
+
+                </ul>
+
+                <p class="small">
+                    Results reflect the most recent completed local
+                    automated test run. They do not represent full
+                    end-to-end test coverage or a security audit.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Technical Challenges -->
+
+        <section class="case-study-section section-alt">
+
+            <div class="container">
+
+                <span class="section-label">Problem Solving</span>
+
+                <h2>Technical Challenges and Solutions</h2>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <h3>Financial Calculation Accuracy</h3>
+
+                            <p class="mb-3">
+                                Financial calculations require careful
+                                handling of decimal values to avoid
+                                rounding inconsistencies.
+                            </p>
+
+                            <p>
+                                <strong class="text-accent">Solution:</strong>
+                                Applied integer-based monetary calculations
+                                in account balance utilities and developed
+                                automated tests for financial aggregation.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <h3>User Data Isolation</h3>
+
+                            <p class="mb-3">
+                                Financial information must remain
+                                separated between authenticated users.
+                            </p>
+
+                            <p>
+                                <strong class="text-accent">Solution:</strong>
+                                Combined authentication checks,
+                                user-scoped queries, relational
+                                constraints, and Row Level Security
+                                policies.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <h3>Production UI Issue</h3>
+
+                            <p class="mb-3">
+                                A user menu issue was encountered
+                                in the deployed application,
+                                affecting access to logout functionality.
+                            </p>
+
+                            <p>
+                                <strong class="text-accent">Solution:</strong>
+                                Investigated the production behavior,
+                                corrected the dropdown component
+                                structure, and verified that logout
+                                functionality worked after deployment.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="feature-card">
+
+                            <h3>Analytics Date Validation</h3>
+
+                            <p class="mb-3">
+                                An automated test identified unexpected
+                                behavior when processing an invalid
+                                analytics period.
+                            </p>
+
+                            <p>
+                                <strong class="text-accent">Solution:</strong>
+                                Introduced explicit period parsing
+                                before resolving date ranges and
+                                verified the corrected behavior
+                                through regression testing.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Deployment -->
+
+        <section class="case-study-section">
+
+            <div class="container">
+
+                <span class="section-label">Delivery</span>
+
+                <h2>Deployment and Version Control</h2>
+
+                <p>
+                    The application is deployed through Vercel,
+                    with Supabase providing the hosted PostgreSQL
+                    database and authentication services.
+                </p>
+
+                <p>
+                    Git and GitHub are used for version control,
+                    feature development, documentation, and
+                    deployment integration.
+                </p>
+
+                <ul class="detail-list">
+
+                    <li>Environment-based application configuration.</li>
+
+                    <li>Version-controlled database migrations.</li>
+
+                    <li>Production build and deployment checks.</li>
+
+                    <li>Application documentation and testing records.</li>
+
+                    <li>Private source code repository.</li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- Learning Outcomes -->
+
+        <section class="case-study-section section-alt">
+
+            <div class="container">
+
+                <span class="section-label">Professional Development</span>
+
+                <h2>Skills and Learning Outcomes</h2>
+
+                <p>
+                    This project provided practical experience in
+                    developing and maintaining a full-stack application
+                    while applying concepts relevant to both software
+                    development and application support.
+                </p>
+
+                <ul class="detail-list">
+
+                    <li>
+                        Full-stack application development using
+                        modern web technologies.
+                    </li>
+
+                    <li>
+                        Relational database modeling and SQL-based
+                        data management.
+                    </li>
+
+                    <li>
+                        Authentication, authorization, and
+                        application security fundamentals.
+                    </li>
+
+                    <li>
+                        Financial business logic and data validation.
+                    </li>
+
+                    <li>
+                        Automated testing and regression prevention.
+                    </li>
+
+                    <li>
+                        Production troubleshooting and issue resolution.
+                    </li>
+
+                    <li>
+                        Cloud deployment and environment configuration.
+                    </li>
+
+                    <li>
+                        Technical documentation and maintainable
+                        application architecture.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- Future Improvements -->
+
+        <section class="case-study-section">
+
+            <div class="container">
+
+                <span class="section-label">Roadmap</span>
+
+                <h2>Future Improvements</h2>
+
+                <ul class="detail-list">
+
+                    <li>Recurring transaction management.</li>
+
+                    <li>Transfers between financial accounts.</li>
+
+                    <li>Transaction import from CSV files.</li>
+
+                    <li>Additional financial reporting options.</li>
+
+                    <li>Expanded integration and end-to-end testing.</li>
+
+                    <li>Improved application monitoring and observability.</li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Actions -->
+
+        <section class="case-study-section section-alt">
+
+            <div class="container text-center">
+
+                <span class="section-label">Explore the Application</span>
+
+                <h2>Expense Tracker</h2>
+
+                <p class="mb-4">
+                    Explore the live application or return to my
+                    portfolio to view other projects.
+                </p>
+
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+
+                    <a
+                        href="https://expense-tracker-puce-nu-26.vercel.app"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-primary-custom">
+
+                        Launch Application
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"
+                            aria-hidden="true"></i>
+
+                    </a>
+
+                    <a
+                        href="../index.html#projects"
+                        class="btn-outline-custom">
+
+                        <i class="fa-solid fa-arrow-left"
+                            aria-hidden="true"></i>
+
+                        Back to Portfolio
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p class="text-center">
+
+                &copy; <span id="currentYear">2026</span>
+                Joslene Rose Pagaduan. All rights reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Back to Top -->
+
+    <button
+        type="button"
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top">
+
+        <i class="fa-solid fa-arrow-up"
+            aria-hidden="true"></i>
+
+    </button>
+
+
+    <!-- Scripts -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <script src="../assets/js/main.js"></script>
+
+</body>
+
+</html>

@@ -4,189 +4,957 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joslene | Portfolio</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <style>
-        body {
-            background-color: #121212;
-            color: #f1f1f1;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
 
-        .orange {
-            color: #FFA500;
-        }
+    <title>Joslene Rose Pagaduan | Professional Portfolio</title>
 
-        .bg-orange {
-            background-color: #FFA500;
-        }
+    <meta name="description"
+        content="Professional portfolio of Joslene Rose Pagaduan, an Application Support Engineer with experience in enterprise application support, SQL, troubleshooting, and software development.">
 
-        .navbar {
-            background-color: #1f1f1f;
-        }
+    <meta name="author" content="Joslene Rose Pagaduan">
+    <meta name="theme-color" content="#0b0f19">
 
-        .nav-link {
-            color: #f1f1f1 !important;
-        }
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        .nav-link:hover {
-            color: #FFA500 !important;
-        }
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
-        .section {
-            padding: 80px 0;
-        }
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+        rel="stylesheet">
 
-        .icon-thick {
-            font-size: 2.5rem;
-            font-weight: 700;
-        }
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        rel="stylesheet">
 
-        .project-img {
-            height: auto;
-            max-width: 100%;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-            transition: transform 0.3s ease;
-        }
-
-        .project-img:hover {
-            transform: scale(1.03);
-        }
-
-        .skills i {
-            font-size: 3rem;
-            margin: 15px;
-            color: #FFA500;
-            font-weight: bold;
-        }
-
-        /* ✅ Hero image custom size */
-        .hero-img {
-            max-width: 450px;
-            width: 100%;
-            height: auto;
-            display: block;
-            margin-left: auto;
-            margin-right: auto;
-        }
-    </style>
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
 <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
+
+    <!-- Navigation -->
+
+    <nav class="navbar navbar-expand-lg fixed-top portfolio-navbar"
+        data-bs-theme="dark"
+        aria-label="Main navigation">
+
         <div class="container">
-            <a class="navbar-brand orange fw-bold" href="#">Joslene</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
+            <a class="navbar-brand" href="#hero">
+                Joslene<span class="text-accent">.</span>
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
                 <span class="navbar-toggler-icon"></span>
+
             </button>
+
             <div class="collapse navbar-collapse" id="navbarNav">
+
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#certifications">Certifications</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
                 </ul>
+
             </div>
+
         </div>
+
     </nav>
 
-    <!-- Hero Section -->
-    <section class="section d-flex align-items-center" style="min-height: 100vh;" id="hero">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-6" data-aos="fade-right">
-                    <h1 class="display-4 fw-bold text-light">Hi, I'm <span class="text-warning">Joslene</span></h1>
-                    <p class="lead">Associate software Engineer | Web Developer</p>
-                </div>
-                <div class="col-md-6 text-center" data-aos="fade-left">
-                    <!-- ✅ Updated image with custom size class -->
-			<img src="resume_profile.jpg" alt="Your photo" class="shadow hero-img rounded-circle">
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <section class="hero-section" id="hero">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-7">
+
+                        <div class="hero-content">
+
+                            <p class="hero-eyebrow">
+                                Welcome to my portfolio
+                            </p>
+
+                            <h1 class="hero-title">
+                                Hi, I'm
+                                <span class="text-accent">
+                                    Joslene Rose Pagaduan.
+                                </span>
+                            </h1>
+
+                            <p class="hero-role">
+                                Application Support Engineer | Software Developer
+                            </p>
+
+                            <p class="hero-description">
+                                I specialize in enterprise application support,
+                                production troubleshooting, and database analysis,
+                                with a growing focus on building reliable and
+                                practical full-stack applications.
+                            </p>
+
+                            <div class="hero-actions">
+
+                                <a href="#projects" class="btn-primary-custom">
+                                    View Projects
+                                    <i class="fa-solid fa-arrow-right"
+                                        aria-hidden="true"></i>
+                                </a>
+
+                                <a href="#contact" class="btn-outline-custom">
+                                    <i class="fa-regular fa-envelope"
+                                        aria-hidden="true"></i>
+                                    Contact Me
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-5">
+
+                        <div class="hero-image-wrapper">
+
+                            <img
+                                src="assets/images/profile/profile.jpg"
+                                alt="Portrait of Joslene Rose Pagaduan"
+                                class="hero-image"
+                                fetchpriority="high">
+
+                        </div>
+
+                    </div>
 
                 </div>
+
             </div>
-        </div>
-    </section>
 
-    <!-- About Section -->
-    <section class="section" id="about">
-        <div class="container" data-aos="fade-up">
-            <h2 class="orange mb-4">About Me</h2>
-            <p>I’m a Computer Engineering graduate with 3 years of experience as an Associate Software Engineer, where I design, develop, and support enterprise applications in live production environments. My role has strengthened my skills in building scalable systems, troubleshooting issues, and collaborating across teams to deliver reliable solutions.</p>
+        </section>
 
-<p>Beyond my professional experience, I’m passionate about web development and automation — especially using Java to build backend systems, streamline workflows, and create efficient, data-driven applications. I enjoy exploring new tools and applying what I learn through hands-on projects, many of which are featured in this portfolio.</p>
-        </div>
-    </section>
 
-    <!-- Skills Section -->
-    <section class="section bg-dark" id="skills">
-        <div class="container text-center" data-aos="fade-up">
-            <h2 class="orange mb-5">Skills</h2>
-            <div class="skills d-flex flex-wrap justify-content-center">
-                <i class="fab fa-python" title="Python"></i>
-                <i class="fas fa-database" title="SQL"></i>
-                <i class="fab fa-js" title="JavaScript"></i>
-                <i class="fab fa-html5" title="HTML5"></i>
-                <i class="fab fa-css3-alt" title="CSS3"></i>
-                <i class="fab fa-bootstrap" title="Bootstrap"></i>
-                <i class="fas fa-chart-line" title="Data Visualization"></i>
-                <i class="fas fa-file-excel" title="Excel"></i>
+        <!-- About Section -->
+
+        <section class="section section-alt" id="about">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <span class="section-label">Introduction</span>
+
+                    <h2 class="section-title">About Me</h2>
+
+                </div>
+
+                <div class="about-content">
+
+                    <p>
+                        I'm a Computer Engineering graduate with approximately
+                        four years of experience in application support and
+                        software engineering, specializing in production support,
+                        incident management, troubleshooting, SQL, and root cause
+                        analysis.
+                    </p>
+
+                    <p>
+                        My professional experience has strengthened my ability
+                        to investigate complex technical issues, maintain
+                        application reliability, and collaborate with
+                        cross-functional teams to deliver effective solutions.
+                    </p>
+
+                    <p>
+                        Beyond my professional responsibilities, I enjoy exploring
+                        software development, cloud technologies, and automation.
+                        I apply these interests through hands-on projects that
+                        allow me to expand my technical skills and build
+                        practical solutions to everyday problems.
+                    </p>
+
+                </div>
+
+                <div class="row g-4 mt-4">
+
+                    <div class="col-md-4">
+
+                        <article class="highlight-card">
+
+                            <i class="fa-solid fa-headset"
+                                aria-hidden="true"></i>
+
+                            <h3>Application Support</h3>
+
+                            <p>
+                                Supporting enterprise applications through
+                                incident resolution, monitoring, and technical
+                                troubleshooting.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="highlight-card">
+
+                            <i class="fa-solid fa-code"
+                                aria-hidden="true"></i>
+
+                            <h3>Software Development</h3>
+
+                            <p>
+                                Building practical web applications while
+                                continuously developing my frontend and backend
+                                engineering skills.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="highlight-card">
+
+                            <i class="fa-solid fa-database"
+                                aria-hidden="true"></i>
+
+                            <h3>Data and Analysis</h3>
+
+                            <p>
+                                Using SQL, application logs, and data analysis
+                                to investigate issues and support informed
+                                technical decisions.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
             </div>
-        </div>
-    </section>
 
-    <!-- Projects Section -->
-    <section class="section" id="projects">
-        <div class="container" data-aos="fade-up">
-            <h2 class="orange mb-5">Highlighted Projects</h2>
-            <div class="row">
-                <div class="col-md-4 mb-4">
-                    <a href="project1.html">
-                        <img src="booktrackr.jpg" alt="Project 1" class="project-img">
-                    </a>
-                    <h5 class="mt-2">BookTrackr</h5>
-                    <p class="mt-2">A lightweight bookstore application built with Java and Vaadin, using a simple servlet container. It features a clean UI, Maven-based structure, and basic CRUD functionality.</p>
+        </section>
+
+
+        <!-- Professional Experience -->
+
+        <section class="section" id="experience">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <span class="section-label">Career</span>
+
+                    <h2 class="section-title">
+                        Professional Experience
+                    </h2>
+
+                    <p class="section-description">
+                        Experience supporting enterprise applications and
+                        maintaining production system reliability.
+                    </p>
+
                 </div>
-                <div class="col-md-4 mb-4">
-                    <a href="project2.html">
-                        <img src="project2.jpg" alt="Project 2" class="project-img">
-                    </a>
-                    <p class="mt-2">Project 2 description goes here. Example: Data pipeline using Python and SQL.</p>
+
+                <div class="timeline">
+
+                    <div class="timeline-item">
+
+                        <article class="experience-card">
+
+                            <h3 class="experience-title">
+                                Application Support Engineer (L2)
+                            </h3>
+
+                            <p class="experience-company">
+                                Accenture
+                            </p>
+
+                            <span class="experience-period">
+                                Current Role
+                            </span>
+
+                            <ul class="experience-list">
+
+                                <li>
+                                    Provide Level 2 production support for
+                                    enterprise applications and investigate
+                                    technical issues affecting business operations.
+                                </li>
+
+                                <li>
+                                    Manage incidents, service requests, problems,
+                                    and changes using ServiceNow while maintaining
+                                    SLA compliance.
+                                </li>
+
+                                <li>
+                                    Perform application log analysis, SQL queries,
+                                    and data validation to identify the causes of
+                                    production issues.
+                                </li>
+
+                                <li>
+                                    Conduct root cause investigations and
+                                    coordinate with development teams to implement
+                                    appropriate resolutions.
+                                </li>
+
+                                <li>
+                                    Support application monitoring, operational
+                                    activities, and technical documentation.
+                                </li>
+
+                                <li>
+                                    Collaborate with cross-functional teams to
+                                    maintain application availability and
+                                    reliability.
+                                </li>
+
+                            </ul>
+
+                        </article>
+
+                    </div>
+
                 </div>
-                <div class="col-md-4 mb-4">
-                    <a href="project3.html">
-                        <img src="project3.jpg" alt="Project 3" class="project-img">
-                    </a>
-                    <p class="mt-2">Project 3 description goes here. Example: Automated report generation tool.</p>
-                </div>
+
             </div>
-        </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section class="section bg-dark" id="contact">
-        <div class="container" data-aos="fade-up">
-            <h2 class="orange mb-4">Contact</h2>
-            <p>Email: <a href="mailto:yourname@email.com" class="orange">jrosepagaduan@gmail.com</a></p>
-            <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" class="orange">linkedin.com/in/joslene-rose-pagaduan-26962336a</a></p>
-            <p>GitHub: <a href="https://github.com/yourusername" class="orange">https://github.com/jrose25</a></p>
-        </div>
-    </section>
+        </section>
+
+
+        <!-- Technical Skills -->
+
+        <section class="section section-alt" id="skills">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <span class="section-label">Expertise</span>
+
+                    <h2 class="section-title">Technical Skills</h2>
+
+                    <p class="section-description">
+                        Technologies and tools used through professional
+                        experience, personal projects, and continuous learning.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="skill-card">
+
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-headset"
+                                    aria-hidden="true"></i>
+                            </div>
+
+                            <h3>Application Support</h3>
+
+                            <div class="skill-tags">
+
+                                <span class="skill-tag">Incident Management</span>
+                                <span class="skill-tag">Problem Management</span>
+                                <span class="skill-tag">Change Management</span>
+                                <span class="skill-tag">Root Cause Analysis</span>
+                                <span class="skill-tag">Log Analysis</span>
+                                <span class="skill-tag">SLA Management</span>
+                                <span class="skill-tag">ServiceNow</span>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="skill-card">
+
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-code"
+                                    aria-hidden="true"></i>
+                            </div>
+
+                            <h3>Programming</h3>
+
+                            <div class="skill-tags">
+
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">TypeScript</span>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="skill-card">
+
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-laptop-code"
+                                    aria-hidden="true"></i>
+                            </div>
+
+                            <h3>Web Development</h3>
+
+                            <div class="skill-tags">
+
+                                <span class="skill-tag">HTML5</span>
+                                <span class="skill-tag">CSS3</span>
+                                <span class="skill-tag">Bootstrap</span>
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Next.js</span>
+                                <span class="skill-tag">Tailwind CSS</span>
+                                <span class="skill-tag">Vaadin</span>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="skill-card">
+
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-database"
+                                    aria-hidden="true"></i>
+                            </div>
+
+                            <h3>Database Management</h3>
+
+                            <div class="skill-tags">
+
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">PostgreSQL</span>
+                                <span class="skill-tag">Supabase</span>
+                                <span class="skill-tag">Data Validation</span>
+                                <span class="skill-tag">Relational Databases</span>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="skill-card">
+
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-cloud"
+                                    aria-hidden="true"></i>
+                            </div>
+
+                            <h3>Cloud and Deployment</h3>
+
+                            <div class="skill-tags">
+
+                                <span class="skill-tag">Microsoft Azure</span>
+                                <span class="skill-tag">Vercel</span>
+                                <span class="skill-tag">GitHub Pages</span>
+                                <span class="skill-tag">Cloud Fundamentals</span>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="skill-card">
+
+                            <div class="skill-icon">
+                                <i class="fa-solid fa-screwdriver-wrench"
+                                    aria-hidden="true"></i>
+                            </div>
+
+                            <h3>Development Tools and Testing</h3>
+
+                            <div class="skill-tags">
+
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">GitHub</span>
+                                <span class="skill-tag">VS Code</span>
+                                <span class="skill-tag">Vitest</span>
+                                <span class="skill-tag">Maven</span>
+                                <span class="skill-tag">Microsoft Excel</span>
+                                <span class="skill-tag">Recharts</span>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Featured Projects -->
+
+        <section class="section" id="projects">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <span class="section-label">Portfolio</span>
+
+                    <h2 class="section-title">Featured Projects</h2>
+
+                    <p class="section-description">
+                        Personal projects that demonstrate practical software
+                        development, problem-solving, and technical learning.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Expense Tracker -->
+
+                    <div class="col-md-6">
+
+                        <article class="project-card">
+
+                            <div class="project-image-wrapper">
+
+                                <img
+                                    src="assets/images/projects/expense-tracker_dashboard.png"
+                                    alt="Expense Tracker financial dashboard"
+                                    class="project-image"
+                                    loading="lazy">
+
+                            </div>
+
+                            <div class="project-content">
+
+                                <span class="project-category">
+                                    Full-Stack Web Application
+                                </span>
+
+                                <h3 class="project-title">
+                                    Expense Tracker
+                                </h3>
+
+                                <p class="project-description">
+                                    A personal finance management application
+                                    designed to help users track income and
+                                    expenses, manage budgets, monitor savings
+                                    goals, and understand spending patterns
+                                    through interactive financial analytics.
+                                </p>
+
+                                <div class="tech-stack">
+
+                                    <span class="tech-tag">Next.js</span>
+                                    <span class="tech-tag">TypeScript</span>
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Tailwind CSS</span>
+                                    <span class="tech-tag">Supabase</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                    <span class="tech-tag">Recharts</span>
+                                    <span class="tech-tag">Vitest</span>
+
+                                </div>
+
+                                <div class="project-actions">
+
+                                    <a
+                                        href="https://expense-tracker-puce-nu-26.vercel.app"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="btn-primary-custom">
+
+                                        Live Demo
+
+                                        <i class="fa-solid fa-arrow-up-right-from-square"
+                                            aria-hidden="true"></i>
+
+                                    </a>
+
+                                    <a
+                                        href="projects/expense-tracker.html"
+                                        class="btn-outline-custom">
+
+                                        Project Details
+
+                                        <i class="fa-solid fa-arrow-right"
+                                            aria-hidden="true"></i>
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- BookTrackr -->
+
+                    <div class="col-md-6">
+
+                        <article class="project-card">
+
+                            <div class="project-image-wrapper">
+
+                                <img
+                                    src="assets/images/projects/booktrackr.jpg"
+                                    alt="BookTrackr bookstore application interface"
+                                    class="project-image"
+                                    loading="lazy">
+
+                            </div>
+
+                            <div class="project-content">
+
+                                <span class="project-category">
+                                    Java Web Application
+                                </span>
+
+                                <h3 class="project-title">
+                                    BookTrackr
+                                </h3>
+
+                                <p class="project-description">
+                                    A lightweight bookstore application built
+                                    with Java and Vaadin, featuring a clean
+                                    user interface, Maven-based project
+                                    structure, and basic create, read, update,
+                                    and delete functionality.
+                                </p>
+
+                                <div class="tech-stack">
+
+                                    <span class="tech-tag">Java</span>
+                                    <span class="tech-tag">Vaadin</span>
+                                    <span class="tech-tag">Maven</span>
+                                    <span class="tech-tag">CRUD</span>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Certifications -->
+
+        <section class="section section-alt" id="certifications">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <span class="section-label">Credentials</span>
+
+                    <h2 class="section-title">Certifications</h2>
+
+                    <p class="section-description">
+                        Professional certifications supporting my technical
+                        knowledge and continuous learning.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+
+                        <article class="certification-card">
+
+                            <div class="certification-icon">
+
+                                <i class="fa-brands fa-microsoft"
+                                    aria-hidden="true"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3 class="certification-title">
+                                    Microsoft Certified: Azure Fundamentals
+                                </h3>
+
+                                <p class="certification-issuer">
+                                    Microsoft
+                                </p>
+
+                                <p class="certification-code">
+                                    AZ-900
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+
+        <section class="section" id="contact">
+
+            <div class="container">
+
+                <div class="section-header text-center">
+
+                    <span class="section-label">Get in Touch</span>
+
+                    <h2 class="section-title">Let's Connect</h2>
+
+                    <p class="section-description">
+                        Feel free to reach out regarding professional
+                        opportunities, technical discussions, or potential
+                        collaborations.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+
+                        <a
+                            href="mailto:jrosepagaduan@gmail.com"
+                            class="contact-card">
+
+                            <div class="contact-icon">
+
+                                <i class="fa-regular fa-envelope"
+                                    aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Email</h3>
+
+                            <p>jrosepagaduan@gmail.com</p>
+
+                        </a>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <a
+                            href="https://linkedin.com/in/joslene-rose-pagaduan-26962336a"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="contact-card">
+
+                            <div class="contact-icon">
+
+                                <i class="fa-brands fa-linkedin-in"
+                                    aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>LinkedIn</h3>
+
+                            <p>Connect with me professionally</p>
+
+                        </a>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <a
+                            href="https://github.com/jsln-rs"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="contact-card">
+
+                            <div class="contact-icon">
+
+                                <i class="fa-brands fa-github"
+                                    aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>GitHub</h3>
+
+                            <p>Explore my public repositories</p>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
 
     <!-- Footer -->
-    <footer class="text-center py-4 bg-orange text-dark">
-        <p>© 2025 Joslene. All rights reserved.</p>
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="row align-items-center g-3">
+
+                <div class="col-md-8">
+
+                    <p>
+                        &copy; <span id="currentYear">2026</span>
+                        Joslene Rose Pagaduan. All rights reserved.
+                    </p>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="footer-links justify-content-md-end">
+
+                        <a
+                            href="mailto:jrosepagaduan@gmail.com"
+                            aria-label="Email">
+
+                            <i class="fa-regular fa-envelope"
+                                aria-hidden="true"></i>
+
+                        </a>
+
+                        <a
+                            href="https://linkedin.com/in/joslene-rose-pagaduan-26962336a"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn profile">
+
+                            <i class="fa-brands fa-linkedin"
+                                aria-hidden="true"></i>
+
+                        </a>
+
+                        <a
+                            href="https://github.com/jsln-rs"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="GitHub profile">
+
+                            <i class="fa-brands fa-github"
+                                aria-hidden="true"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init();
+
+    <!-- Back to Top -->
+
+    <button
+        type="button"
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top">
+
+        <i class="fa-solid fa-arrow-up"
+            aria-hidden="true"></i>
+
+    </button>
+
+
+    <!-- Scripts -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js">
     </script>
+
+    <script src="assets/js/main.js"></script>
+
 </body>
 
 </html>
